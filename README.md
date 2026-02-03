@@ -1,1 +1,2 @@
-# NNPTUD_Ngay2
+Họ và tên: Nguyễn Hữu Trung
+MSSV : 2280603453
